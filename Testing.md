@@ -98,3 +98,23 @@ Tests that the middleware returns 404 if the review doesn't exist.
 Tests validateUserById middlware.
 ### Should 404 if user doesn't exist
 Tests that the middleware returns 404 if the user doesn't exist.
+# Review Model
+Tests review database model.
+## reviews-model_add_review.spec.js
+Tests `addReview()`.
+### Adds review
+Tests that a review is properly added to the database.
+## reviews-model_delete_review.spec.js
+Tests `deleteReview()`.
+### Deletes review
+Tests that the review is properly deleted from the database.
+## reviews-model_find_review_by_id.spec.js
+Tests `findReviewById()`.
+### Returns review when review found
+Tests that the review is returned when found.
+### Returns null when no review found
+Tests that null is returned when no review found.
+## reviews-model_update_review.spec.js
+Tests `updateReview()`.
+### Updates review
+Tests that a review is successfully updated.
