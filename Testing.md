@@ -128,3 +128,19 @@ Tests that all reviews are returned.
 Tests `GET /api/reviews/:reviewId`.
 ### Return correct body
 Tests that the proper review is returned.
+# User Model
+Tests user database model.
+## users-model_add_user.spec.js
+Tests `addUser()`.
+### New user gets added to database
+Tests that user is properly added to the database.
+### Returns result of findUserById
+Tests that addUser returns the result of findUserById.
+### Adding duplicate user causes errors
+Tests that a duplicate user cannot be created.
+## users-model_find_user_by_id.spec.js
+Tests `findUserById()`.
+### Returns user when user found
+Tests that the user is return when user exists.
+### Returns null when no user found
+Tests that null is return when user doesn't exist.
