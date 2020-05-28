@@ -50,3 +50,51 @@ Tests that all companies are returned in the body.
 Tests `GET /api/companies/:companyId`.
 ### Return correct body
 Tests that the company is returned in the body.
+# Middleware
+Tests middleware.
+## middleware_checkForAdmin.spec.js
+Tests checkForAdmin middleware.
+### Should return 403 if not admin
+Tests that the middleware returns 403 if the user isn't an admin.
+### Should not return 403 if admin
+Tests that the middleware doesn't return 403 if the user is an admin.
+## middleware_checkForCompanyData.spec.js
+Tests checkForCompanyData middleware.
+### Return 400 if required field is missing
+Tests that the middleware returns 400 if a missing field is missing.
+### Return 400 if body is empty
+Tests that the middleware returns 400 if the body is empty.
+## middleware_checlForLoginData.spec.js
+Tests checkForLoginData middleware.
+### Return 400 if required field is missing
+Tests that the middleware returns 400 if a missing field is missing.
+### Return 400 if body is empty
+Tests that the middleware returns 400 if the body is empty.
+## middleware_checkForRegisterData.spec.js
+Tests checkForRegisterData middleware.
+### Return 400 if required field is missing
+Tests that the middleware returns 400 if a missing field is missing.
+### Return 400 if body is empty
+Tests that the middleware returns 400 if the body is empty.
+## middleware_checkForReviewData.spec.js
+Tests checkForReviewData middleware.
+### Return 400 if required field is missing
+Tests that the middleware returns 400 if a missing field is missing.
+### Return 400 if body is empty
+Tests that the middleware returns 400 if the body is empty.
+## middleware_restricted.spec.js
+Tests restricted middleware.
+### Token is needed for endpoints
+Tests that a token is required for endpoints.
+## middleware_validateCompanyById
+Tests validateCompanyById middleware.
+### Should 404 error if the company doesn't exist
+Tests that the middleware returns 404 if the company doesn't exist.
+## middleware_validateReviewId
+Tests validateReviewId middleware.
+### Should 404 error if the review doesn't exist
+Tests that the middleware returns 404 if the review doesn't exist.
+## middleware_validateUserById.spec.js
+Tests validateUserById middlware.
+### Should 404 if user doesn't exist
+Tests that the middleware returns 404 if the user doesn't exist.
