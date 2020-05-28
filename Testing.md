@@ -118,3 +118,13 @@ Tests that null is returned when no review found.
 Tests `updateReview()`.
 ### Updates review
 Tests that a review is successfully updated.
+# Review Router
+Tests `/api/reviews`
+## reviews-router_find_all_reviews.spec.js
+Tests `GET /api/reviews`.
+### Returns correct body
+Tests that all reviews are returned.
+## reviews-router_find_review_by_id.spec.js
+Tests `GET /api/reviews/:reviewId`.
+### Return correct body
+Tests that the proper review is returned.
