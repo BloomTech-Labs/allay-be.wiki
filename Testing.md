@@ -144,3 +144,37 @@ Tests `findUserById()`.
 Tests that the user is return when user exists.
 ### Returns null when no user found
 Tests that null is return when user doesn't exist.
+# UserRouter
+Tests `/api/users`.
+## users-router_add_review.spec.js
+Tests `POST /api/users/:userId/add-review`.
+### Returns correct body
+Tests that the endpoint returns the review created.
+## users-router_bind_user.spec.js
+Tests `PUT /api/users/:userId/bind`
+### Should return proper body
+Tests that the endpoint returns the update user.
+## users-router_delete_user.spec.js
+Tests `DELETE /api/users/:userId`
+### Deletes user on success
+Tests that the user is successfully deleted.
+## users-router_find_all_users.spec.js
+Tests `GET /api/users/all`.
+### Should return proper body
+Tests that all users are returned in the body.
+## users-router_find_user_by_id.spec.js
+Tests `GET /api/users/:userId`.
+### Should return proper body
+Tests that the user is returned in the body.
+## users-router_update_user.spec.js
+Tests `PUT /api/users/:userId`.
+### Correctly hashes password
+Tests that updating password hashes it.
+### Accepts correct user fields
+Tests that all proper fields can be edited.
+### Ignores invalid fields
+Tests that invalid fields are ignored.
+### Returns correct body
+Tests that the updated user info is returned.
+### Return 409 on duplicate
+Tests that a 409 status code is returned when duplicate email is used.
